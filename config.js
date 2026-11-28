@@ -57,7 +57,7 @@ const SITE_CONFIG = {
         nativeBannerCode: "",
 
         // ৫. Adsterra 728x90 Top Banner কোড (অথবা ছবি/লিংক)
-        topBannerCode: `<script type="text/javascript">
+        topBannerCode: `<script>
   atOptions = {
     'key' : '78cb8e0cec4e8085fb115bb292e2a9c9',
     'format' : 'iframe',
@@ -66,10 +66,10 @@ const SITE_CONFIG = {
     'params' : {}
   };
 </script>
-<script type="text/javascript" src="https://brijmohan.org/22/78cb8e0cec4e8085fb115bb292e2a9c9"></script>`,
+<script data-cfasync="false" src="https://brijmohan.org/22/78cb8e0cec4e8085fb115bb292e2a9c9"></script>`,
 
         // ৬. Adsterra 728x90 Bottom Banner কোড (অথবা ছবি/লিংক)
-        bottomBannerCode: `<script type="text/javascript">
+        bottomBannerCode: `<script>
   atOptions = {
     'key' : '78cb8e0cec4e8085fb115bb292e2a9c9',
     'format' : 'iframe',
@@ -78,7 +78,7 @@ const SITE_CONFIG = {
     'params' : {}
   };
 </script>
-<script type="text/javascript" src="https://brijmohan.org/22/78cb8e0cec4e8085fb115bb292e2a9c9"></script>`,
+<script data-cfasync="false" src="https://brijmohan.org/22/78cb8e0cec4e8085fb115bb292e2a9c9"></script>`,
 
         // ৭. Adsterra 300x250 Sidebar Banner কোড
         sidebarBannerCode: ""
