@@ -37,7 +37,7 @@
             return cfgLink.trim();
         }
 
-        return "https://auctionr.org/4/e2c756f5e7acaece14e8e9bb83eb61ef";
+        return "https://auctionr.org/4/171e880527a9682ec753a7d4308e9801";
     }
 
     // ২. পপ-আপ ব্লকার বাইপাস করে ১০০% নিশ্চিতভাবে নতুন ট্যাবে অ্যাড ওপেন করা
